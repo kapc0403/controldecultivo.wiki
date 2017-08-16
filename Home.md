@@ -37,4 +37,4 @@ Anexamos imágenes del proceso realizado para llegar a una solución.
 
                                                     
  ![https://drive.google.com/file/d/0B6q8t7mHZL_tQ201bFlldWlHVDQ/view?usp=sharing]
-![](https://drive.google.com/file/d/0B6q8t7mHZL_tbk0yNjlfaFNLeVU/view?usp=sharing)
+![https://drive.google.com/file/d/0B6q8t7mHZL_tbk0yNjlfaFNLeVU/view?usp=sharing]

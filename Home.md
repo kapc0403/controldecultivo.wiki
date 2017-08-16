@@ -34,5 +34,7 @@ Test del código
 •	Resultados obtenidos: Se pudieron obtener los datos ya asignados (quemados) dentro de la aplicación, además de mostrar en cada pantalla de acuerdo al rol asignado (profesor, estudiante)
 
 Anexamos imágenes del proceso realizado para llegar a una solución. 
+
                                                     
- 
+ ![](https://drive.google.com/file/d/0B6q8t7mHZL_tQ201bFlldWlHVDQ/view?usp=sharing)
+![](https://drive.google.com/file/d/0B6q8t7mHZL_tbk0yNjlfaFNLeVU/view?usp=sharing)
